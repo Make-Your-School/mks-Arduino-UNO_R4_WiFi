@@ -1,7 +1,5 @@
 # Touch Sensor
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
-
 Einige der Pins des Arduino Uno R4 Wifi können als _Touch-Sensoren_ genutzt werden.
 Dieses Beispiel zeigt dir, wie das funktioniert.
 
