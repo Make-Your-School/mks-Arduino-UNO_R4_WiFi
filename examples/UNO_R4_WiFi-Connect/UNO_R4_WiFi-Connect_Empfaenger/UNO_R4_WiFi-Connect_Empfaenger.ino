@@ -1,3 +1,5 @@
+// Beispiel: empfängt den Zustand eines Tasters per WLAN von einem zweiten Arduino.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include "arduino_secrets.h"
 #include <WiFiS3.h>

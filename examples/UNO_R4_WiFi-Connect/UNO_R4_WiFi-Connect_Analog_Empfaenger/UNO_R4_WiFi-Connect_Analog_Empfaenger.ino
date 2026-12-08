@@ -1,3 +1,6 @@
+// Beispiel: empfängt einen Analogwert per WLAN von einem zweiten Arduino.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Extra benötigte Libraries:
 // - ArduinoGraphics
 
