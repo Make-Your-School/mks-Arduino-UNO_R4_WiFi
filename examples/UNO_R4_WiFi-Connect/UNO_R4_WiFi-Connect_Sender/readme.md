@@ -13,6 +13,14 @@ Es gibt jeweils einen passenden Beispiel-Sketch dafür.
 - Lade den Sketch hoch.
 - Wenn du den Taster drückst, sendet der Arduino diese Information an den anderen Arduino.
 
+Starte zuerst den Empfänger: er erzeugt das WLAN, mit dem sich der Sender verbindet.
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheinen der Verbindungsaufbau und `Taster:1` oder `Taster:0`
+
 ## Aufgabe
 
 - Tausche den Taster gegen einen Dreh-Regler aus.

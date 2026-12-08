@@ -1,6 +1,6 @@
 # RTC Wecker
 
-![start-bild der animation](<mys animation m.avif>)
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
 
 Du benötigst keine externen Bauteile.
 
@@ -8,7 +8,7 @@ Du benötigst keine externen Bauteile.
 - Öffne den seriellen Monitor.
 - Dort wird jede Sekunde die *aktuelle* Uhrzeit angezeigt.
   Das funktioniert aktuell nur, wenn die passende *Start-Zeit* kurz vor dem Hochladen des Sketches eingetragen wurde. 
-- Immer, wenn die Sekunden ´0´ sind, wird der Alarm ausgelöst und die eingebaute LED (nahe Pin 13) wechselt den Zustand zwischen Aus/Ein.
+- Immer, wenn die Sekunden `0` sind, wird der Alarm ausgelöst und die eingebaute LED (nahe Pin 13) wechselt den Zustand zwischen Aus/Ein.
 
 ## Weitere Informationen
 

@@ -1,5 +1,7 @@
 # LEDMatrix - einfacher Start
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
+
 ![bild der animation](<20260203_113029 OP.avif>)
 
 Du benötigst keine externen Bauteile.
